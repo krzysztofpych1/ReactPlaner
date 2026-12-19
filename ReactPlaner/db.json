@@ -1,0 +1,39 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "teacherId": 1,
+      "subjectId": 1,
+      "classId": 1,
+      "room": "A01",
+      "day": "Poniedziałek",
+      "startTime": "08:00",
+      "endTime": "08:45",
+      "createdAt": "07-12-2026"
+    }
+  ],
+  "teachers": [
+    {
+      "id": 1,
+      "firstName": "Adam",
+      "lastName": "Abacki",
+      "email": "adamabacki@gmail.pl",
+      "phone": "123456789",
+      "availability": [
+        { "day": "Wtorek", "from": "08:00", "to": "16:00" },
+        { "day": "Środa", "from": "08:00", "to": "08:45" }
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Język polski",
+      "color": "#4287f5",
+      "description": "Zajęcia z panem Abackim."
+    }
+  ],
+  "classes": [
+    { "id": 1, "name": "3A", "studentCount": 27 }
+  ]
+}
